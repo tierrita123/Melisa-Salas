@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto – VerdeVivo</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            background: #f4f9f4;
+            font-family: "Poppins", sans-serif;
+            color: #4c4c4c;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background-color: #c9e4c5;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* SECCIÓN CONTACTO */
+        .contacto-section {
+            max-width: 900px;
+            margin: 60px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .titulo-seccion {
+            text-align: center;
+            color: #5ba76d;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .texto-intro {
+            text-align: center;
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            color: #6b886d;
+        }
+
+        /* TARJETAS */
+        .contacto-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .contact-card {
+            text-align: center;
+            background: #f7fcf7;
+            padding: 25px;
+            border-radius: 20px;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            background: #e9f5e7;
+        }
+
+        .icon-circle {
+            background: #a7d7a2;
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .icon-circle img {
+            width: 100%;
+            
+        }
+
+        .texto-contacto {
+            color: #5a775e;
+            font-weight: 500;
+        }
+
+        /* FORMULARIO */
+        .form-kawaii {
+            margin-top: 30px;
+            background: #f7fcf7;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .input-kawaii {
+            border-radius: 10px;
+        }
+
+        .btn-kawaii {
+            background: #74c686;
+            color: white;
+            border-radius: 12px;
+            padding: 12px 25px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: none;
+            transition: 0.3s;
+        }
+
+        .btn-kawaii:hover {
+            background: #5ba76d;
+        }
+
+        .mensaje-exito {
+            margin-top: 15px;
+            color: #4ea260;
+            font-size: 1.1rem;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        /* MAPA */
+        .mapa-container {
+            margin-top: 30px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #d8e8d4;
+            padding: 25px 0;
+            text-align: center;
+            margin-top: 60px;
+            border-radius: 20px 20px 0 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg px-4">
+    <a class="navbar-brand" href="index.html">🌱 VerdeVivo</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
+            <li class="nav-item"><a class="nav-link" href="reservas.html">Reservas</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+            <li class="nav-item"><a class="nav-link" href="carrito.html"><i class="bi bi-cart3"></i></a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- SECCIÓN CONTACTO -->
+<section class="contacto-section">
+
+    <h2 class="titulo-seccion">🌿 ¡Queremos escucharte! 🌿</h2>
+    <p class="texto-intro">
+        En VerdeVivo valoramos tu opinión. Escríbenos si tienes dudas,
+        sugerencias o deseas comunicarte con nosotros 🍃.
+    </p>
+
+    <!-- TARJETAS -->
+    <div class="contacto-grid">
+        <div class="contact-card">
+            <div class="icon-circle">
+                <img src="https://i.ibb.co/zhgGf8h4/descarga-10.jpg" alt="email">
+            </div>
+            <h4>Email</h4>
+            <p class="texto-contacto">verdevivorestaurante@gmail.com</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="icon-circle">
+                <img src="https://i.ibb.co/WWzYpzrQ/Isana-Men-T-ra-K-p-Normal-Cilt-Hydro-300-ml.jpg" alt="phone">
+            </div>
+            <h4>Teléfono</h4>
+            <p class="texto-contacto">+591 78967767</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="icon-circle">
+                <img src="https://i.ibb.co/zhgGf8h4/descarga-10.jpg" alt="ubicación">
+            </div>
+            <h4>Dirección</h4>
+            <p class="texto-contacto">Calle Jardines Verdes #123, La Paz – Bolivia</p>
+        </div>
+
+    </div>
+
+    <!-- FORMULARIO -->
+    <h3 class="text-success fw-bold mt-5 text-center">🌸 Envíanos un Mensaje 🌸</h3>
+
+    <form class="form-kawaii" id="formContacto">
+        <div class="mb-3">
+            <label class="fw-bold">Nombre</label>
+            <input type="text" id="nombre" class="form-control input-kawaii" placeholder="Tu nombre...">
+        </div>
+
+        <div class="mb-3">
+            <label class="fw-bold">Email</label>
+            <input type="email" id="email" class="form-control input-kawaii" placeholder="tu@email.com">
+        </div>
+
+        <div class="mb-3">
+            <label class="fw-bold">Mensaje</label>
+            <textarea id="mensaje" class="form-control input-kawaii" rows="4" placeholder="Escribe tu mensaje..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-kawaii w-100 mt-2">🌱 Enviar Mensaje</button>
+
+        <p class="mensaje-exito" id="mensajeExito" style="display:none;">
+            💚 ¡Gracias por escribirnos! Te responderemos pronto.
+        </p>
+    </form>
+
+    <!-- MAPA -->
+    <h3 class="text-success fw-bold mt-5 text-center">📍 Encuéntranos</h3>
+     <div class="mapa-container">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3831.69274808104!2d-68.119293!3d-16.500767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915eda8ce3d0bf65%3A0xccfcf04f0d321215!2sLa%20Paz!5e0!3m2!1ses-419!2sbo!4v1699999999999"
+            width="100%" height="320" style="border:0; border-radius:20px;"
+            allowfullscreen="" loading="lazy">
+        </iframe>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>🌱 VerdeVivo – Restaurante Vegano © 2025</p>
+    <p>Sabores naturales que enamoran 🍃</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Validación simple -->
+<script>
+    document.getElementById("formContacto").addEventListener("submit", function(e){
+        e.preventDefault();
+        
+    alert("¡Gracias por tu mensaje! Te responderemos pronto 🌿");
+    this.reset();
+        let nombre = nombre.value.trim();
+        let email = email.value.trim();
+        let mensaje = mensaje.value.trim();
+        let exito = document.getElementById("mensajeExito");
+
+        if(!nombre || !email || !mensaje){
+            alert("Por favor completa todos los campos 🌱");
+            return;
+        }
+        exito.style.display = "block";
+        this.reset();
+    });
+    
+</script>
+
+</body>
+</html>
